@@ -25,10 +25,10 @@
                             <th>Waktu</th>
                             <th>Ruang</th>
                             <th>Aksi</th>
-                          </tr>
-                        </thead>
-                        <tfoot>
-                          <tr>
+                        </tr>
+                    </thead>
+                    <tfoot>
+                        <tr>
                             <th>No</th>
                             <th>Id</th>
                             <th>Kode Dosen</th>
